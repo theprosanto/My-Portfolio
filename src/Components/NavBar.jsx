@@ -2,6 +2,8 @@ import React from 'react'
 import Container from './Container'
 
 import logo from '../assets/theprosantologo.png'
+import { MdOutlineFileDownload } from "react-icons/md";
+
 
 const NavBar = () => {
   return (
@@ -17,7 +19,10 @@ const NavBar = () => {
                 <li>Skills</li>
                 <li>Contact</li>
             </ul>
-            <button className='bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded'>Hire Me</button>
+            <div className='flex items-center bg-amber-600 hover:bg-amber-500 text-white px-4 py-2 rounded gap-1'>
+              <MdOutlineFileDownload className='text-xl' />
+              <button className=''><a href="src/assets/Resume.pdf" target="_blank" rel="noopener noreferrer">RESUME</a></button>
+            </div>
         </div>
       </Container>
     </div>

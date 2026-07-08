@@ -3,10 +3,12 @@ import { createRoot } from 'react-dom/client'
 import './index.css'
 import NavBar from './Components/NavBar'
 import Banner from './Components/Banner'
+import AboutMe from './Components/AboutMe'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     <NavBar/>
     <Banner/>
+    <AboutMe/>
   </StrictMode>,
 )
