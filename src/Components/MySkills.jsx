@@ -20,8 +20,8 @@ const MySkills = () => {
 
         <Container>
             <div className='text-center pt-20'>
-            <h1 className='font-bold text-xl'>-- MY SKILLS --</h1>
-            <h2 className='text-4xl'>My Technical Skills</h2>
+            <h1 className='text-xl'>-- MY SKILLS --</h1>
+            <h2 className='text-4xl font-bold pb-10'>My Technical Skills</h2>
         </div>
         <div>
             <div className='flex justify-between'>

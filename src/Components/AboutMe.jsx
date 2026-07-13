@@ -11,8 +11,8 @@ const AboutMe = () => {
     <div>
       <Container>
         <div className='text-center pt-20'>
-            <h1>-- ABOUT ME --</h1>
-            <h2>Get to Know Me</h2>
+            <h1 className='text-xl'>-- ABOUT ME --</h1>
+            <h2 className='text-4xl font-bold pb-10'>Get to Know Me</h2>
             <p>I am a passionate web developer with a strong foundation in both frontend and backend technologies. I love creating beautiful, functional, and user-friendly websites that provide an excellent user experience.</p>
         </div>
             <div>
